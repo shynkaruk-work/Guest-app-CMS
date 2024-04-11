@@ -89,7 +89,7 @@
 
                                                                         <?php } ?>
                                                                     <?php } 
-                                                                    else{ ?>    
+                                                                     else{ ?>    
                                                                     
                                                                         <option hidden value="" >Select Room</option>
                                                                         <?php foreach($data[2] as $room){ ?>
@@ -105,7 +105,8 @@
                                                                                 <?php } ?>    
 
                                                                         <?php } ?>
-                                                                    <?php } ?>    
+                                                                    <?php } ?>
+                                                                       
                                                  
                                                                     
                                                                     </select> 
@@ -132,8 +133,8 @@
                                 <form id='cart_submit_Form' action="http://localhost/GuestPro/Customers/placeOrder" method="POST" >
                                 <div class="delevery-date-time-value">
                                     <!-- <input type="date" name="delevery_date" id="delevery_date"  > -->
-                                    <input type="text" id="date" name="delevery_date">
-                                    <input type="text" id="Deltime" name="delevery_time">
+                                    <input type="text" id="date" name="delivery_date">
+                                    <input type="text" id="Deltime" name="delivery_time">
                                     <!-- <input type="time" name="delevery_time" id="delevery_time" minlength="2.00pm" > -->
                                     <!-- <input type="time" id="time" name="time" min="08:00 AM" max="18:00"> -->
                                 </div>
@@ -169,9 +170,9 @@
                                         <!-- <form id='cart_submit_Form' action="http://localhost/GuestPro/Customers/placeOrder" method="POST" > -->
                                             <button type='submit' >PlaceOrder</button>
                                             <input type="hidden" id="total_items_Price" name="amount"   > 
-                                            <?php if(!empty($data[3])){?>
+                                            <!-- <?php if(!empty($data[3])){?>
                                                 <input type="hidden" name="order_id" value="<?php echo $data[3]; ?>">
-                                            <?php } ?>
+                                            <?php } ?> -->
                                     
                                             <!-- <button type='submit' onclick="submitForm()" >PlaceOrder</button> -->
                                 </form>
