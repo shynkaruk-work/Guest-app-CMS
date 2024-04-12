@@ -98,19 +98,16 @@
             <div class="col col-4" data-label="CheckOut Date"><?php echo $item->status; ?></div>
             <div class="col col-5" data-label="Action">
                 
-                <form class="cancelRequest" id="<?php echo $item->request_id.'formId';?> " action="<?php echo URLROOT;?>/Customers/deleteReservation" method='POST' >
+                <form class="cancelRequest" id="<?php echo $item->request_id.'formId';?> " action="<?php echo URLROOT;?>/Customers/updateServiceRequests" method='POST' >
                     <input type="hidden" name="request_id" value="<?php echo $item->request_id; ?>">
-                    <input type="hidden" name="roomNo" value="<?php echo $item->roomNo; ?>">
-                    <button type="submit" name="delete"   ><i class='fa-solid fa-trash fa-lg'></i></button>
+    
+                    <button type="submit" name="cancel-servicerequest"   ><i class='fa-solid fa-trash fa-lg'></i></button>
                 </form>
 
-                <form class="editRequest" action="<?php echo URLROOT;?>/Customers/reservation" method='POST' >
+                <form class="editRequest" action="<?php echo URLROOT;?>/Customers/updateServiceRequests" method='POST' >
                     <input type="hidden" name="request_id" value="<?php echo $item->request_id; ?>">
-                    <input type="hidden" name="roomNo" value="<?php echo $item->roomNo; ?>">
-                    <input type="hidden" name="indate" value="<?php echo $item->checkIn; ?>">
-                    <input type="hidden" name="outdate" value="<?php echo $item->checkOut; ?>">
-                    <input type="hidden" name="roomcount" value="<?php echo $item->roomcount; ?>">
-                    <button type="submit" name="edit-reservation" class="edit"   ><i class="fa-regular fa-pen-to-square"></i></button>
+                    
+                    <button type="submit" name="editServcieRequest" class="edit"   ><i class="fa-regular fa-pen-to-square"></i></button>
                 </form>
             </div>
             </li>
