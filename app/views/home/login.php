@@ -50,7 +50,7 @@
            		    	<input type="password" class="input"  name='password' id="password"  value="<?php echo $data['password'];?>" >
             	   </div>
             	</div>
-            	<a href="#">Forgot Password?</a>
+            	<a href="<?php echo URLROOT;?>/users/forgetPassword">Forgot Password?</a>
             	<input type="submit" class="btn" value="Login">
             </form>
         </div>
